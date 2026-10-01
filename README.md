@@ -102,30 +102,4 @@
 
 ---
 
-## 🏆 Conquistas
-
-<p align="center">
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=jaumm0&theme=radical&no-frame=true&no-bg=true&row=1&column=7"/>
-  <img src="https://github-profile-trophy.vercel.app/?username=jaumm0&theme=flat&no-frame=true&no-bg=true&row=1&column=7" alt="Troféus do perfil"/>
-</picture>
-</a>
-</p>
-
-<!--
-<h2>🐍 A cobra dos commits</h2>
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaumm0/jaumm0/output/github-contribution-grid-snake.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/jaumm0/jaumm0/output/github-contribution-grid-snake.svg" alt="Animação snake das contribuições"/>
-</picture>
-</p>
-Para ativar: crie .github/workflows/snake.yml (arquivo incluso nesta pasta) no repo
-jaumm0/jaumm0, rode o workflow uma vez (Actions → Run workflow) → o branch "output"
-será criado com o SVG → aí remova este comentário e a cobra aparece. 🎉
--->
-
----
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:6366f1,100:38bdf8&height=120&section=footer" alt="Onda decorativa"/>
