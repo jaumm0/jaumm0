@@ -73,38 +73,6 @@
 
 ---
 
-## 📂 Projetos em destaque
-
-<p align="center">
-<a href="https://github.com/jaumm0/Portifolio-2.0">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jaumm0&repo=Portifolio-2.0&hide_border=true&theme=dark"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=jaumm0&repo=Portifolio-2.0&hide_border=true&theme=default" alt="Portifolio-2.0"/>
-</picture>
-</a>
-<a href="https://github.com/jaumm0/mrl-odonto">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jaumm0&repo=mrl-odonto&hide_border=true&theme=dark"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=jaumm0&repo=mrl-odonto&hide_border=true&theme=default" alt="mrl-odonto"/>
-</picture>
-</a>
-<br/>
-<a href="https://github.com/jaumm0/SeachProfilleGitHubAPI">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jaumm0&repo=SeachProfilleGitHubAPI&hide_border=true&theme=dark"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=jaumm0&repo=SeachProfilleGitHubAPI&hide_border=true&theme=default" alt="SeachProfilleGitHubAPI"/>
-</picture>
-</a>
-<a href="https://github.com/jaumm0/Page-psicologa-freela">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=jaumm0&repo=Page-psicologa-freela&hide_border=true&theme=dark"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=jaumm0&repo=Page-psicologa-freela&hide_border=true&theme=default" alt="Page-psicologa-freela"/>
-</picture>
-</a>
-</p>
-
----
-
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
@@ -159,22 +127,5 @@ será criado com o SVG → aí remova este comentário e a cobra aparece. 🎉
 -->
 
 ---
-
-## 🤝 Vamos construir algo juntos?
-
-<p align="center">
-<strong>Estou aberto a novas oportunidades e projetos! 💼</strong><br/><br/>
-Se você tem uma vaga de front-end, um projeto legal ou só quer trocar ideia sobre tech: me chama! 👇<br/><br/>
-<a href="https://www.linkedin.com/in/joaoanjoadev/">
-  <img src="https://img.shields.io/badge/Me%20chama%20no%20LinkedIn!-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-</p>
-
-<br/>
-
-<p align="center">
-⭐ Se um projeto meu te inspirar, deixa uma estrela — isso faz muita diferença! ⭐<br/><br/>
-Feito com ❤️ e ☕ por <strong>João Victor</strong>
-</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:6366f1,100:38bdf8&height=120&section=footer" alt="Onda decorativa"/>
